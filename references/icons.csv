@@ -1,0 +1,106 @@
+No,Category,Icon Name,Keywords,Best For,Style
+1,Navigation,list,hamburger menu navigation toggle bars,Mobile navigation drawer toggle sidebar,Outline
+2,Navigation,arrow-left,back previous return navigate,Back button breadcrumb navigation,Outline
+3,Navigation,arrow-right,next forward continue navigate,Forward button next step CTA,Outline
+4,Navigation,caret-down,dropdown expand accordion select,Dropdown toggle accordion header,Outline
+5,Navigation,caret-up,collapse close accordion minimize,Accordion collapse minimize,Outline
+6,Navigation,house,homepage main dashboard start,Home navigation main page,Outline
+7,Navigation,x,close cancel dismiss remove exit,Modal close dismiss button,Outline
+8,Navigation,arrow-square-out,open new tab external link,External link indicator,Outline
+9,Action,plus,add create new insert,Add button create new item,Outline
+10,Action,minus,remove subtract decrease delete,Remove item quantity decrease,Outline
+11,Action,trash,delete remove discard bin,Delete action destructive,Outline
+12,Action,pencil-simple,pencil modify change update,Edit button modify content,Outline
+13,Action,floppy-disk,disk store persist save,Save button persist changes,Outline
+14,Action,download-simple,export save file download,Download file export,Outline
+15,Action,upload-simple,import file attach upload,Upload file import,Outline
+16,Action,copy,duplicate clipboard paste,Copy to clipboard,Outline
+17,Action,share,social distribute send,Share button social,Outline
+18,Action,magnifying-glass,find lookup filter query,Search input bar,Outline
+19,Action,funnel,sort refine narrow options,Filter dropdown sort,Outline
+20,Action,gear,gear cog preferences config,Settings page configuration,Outline
+21,Status,check,success done complete verified,Success state checkmark,Outline
+22,Status,check-circle,success verified approved complete,Success badge verified,Outline
+23,Status,x-circle,error failed cancel rejected,Error state failed,Outline
+24,Status,warning,warning caution attention danger,Warning message caution,Outline
+25,Status,warning-circle,info notice information help,Info notice alert,Outline
+26,Status,info,information help tooltip details,Information tooltip help,Outline
+27,Status,circle-notch,loading spinner processing wait,Loading state spinner,Outline
+28,Status,clock,time schedule pending wait,Pending time schedule,Outline
+29,Communication,envelope,email message inbox letter,Email contact inbox,Outline
+30,Communication,chat-circle,chat comment bubble conversation,Chat comment message,Outline
+31,Communication,phone,call mobile telephone contact,Phone contact call,Outline
+32,Communication,paper-plane-tilt,submit dispatch message airplane,Send message submit,Outline
+33,Communication,bell,notification alert ring reminder,Notification bell alert,Outline
+34,User,user,profile account person avatar,User profile account,Outline
+35,User,users,team group people members,Team group members,Outline
+36,User,user-plus,add invite new member,Add user invite,Outline
+37,User,sign-in,signin authenticate enter,Login signin,Outline
+38,User,sign-out,signout exit leave logout,Logout signout,Outline
+39,Media,image,photo picture gallery thumbnail,Image photo gallery,Outline
+40,Media,video,movie film play record,Video player media,Outline
+41,Media,play,start video audio media,Play button video audio,Outline
+42,Media,pause,stop halt video audio,Pause button media,Outline
+43,Media,speaker-high,sound audio speaker music,Volume audio sound,Outline
+44,Media,microphone,microphone record voice audio,Microphone voice record,Outline
+45,Media,camera,photo capture snapshot picture,Camera photo capture,Outline
+46,Commerce,shopping-cart,cart checkout basket buy,Shopping cart e-commerce,Outline
+47,Commerce,shopping-bag,purchase buy store bag,Shopping bag purchase,Outline
+48,Commerce,credit-card,payment card checkout stripe,Payment credit card,Outline
+49,Commerce,currency-dollar,money price currency cost,Price money currency,Outline
+50,Commerce,tag,label price discount sale,Price tag label,Outline
+51,Commerce,gift,present reward bonus offer,Gift reward offer,Outline
+52,Commerce,percent,discount sale offer promo,Discount percentage sale,Outline
+53,Data,chart-bar,analytics statistics graph metrics,Bar chart analytics,Outline
+54,Data,chart-pie,statistics distribution breakdown,Pie chart distribution,Outline
+55,Data,trend-up,growth increase positive trend,Growth trend positive,Outline
+56,Data,trend-down,decline decrease negative trend,Decline trend negative,Outline
+57,Data,activity,pulse heartbeat monitor live,Activity monitor pulse,Outline
+58,Data,database,storage server data backend,Database storage,Outline
+59,Files,file,document page paper doc,File document,Outline
+60,Files,file-text,document text page article,Text document article,Outline
+61,Files,folder,directory organize group files,Folder directory,Outline
+62,Files,folder-open,expanded browse files view,Open folder browse,Outline
+63,Files,paperclip,attachment attach file link,Attachment paperclip,Outline
+64,Files,link,url hyperlink chain connect,Link URL hyperlink,Outline
+65,Files,clipboard,paste copy buffer notes,Clipboard paste,Outline
+66,Layout,grid-four,tiles gallery layout dashboard,Grid layout gallery,Outline
+67,Layout,list-bullets,rows table lines items,List view rows,Outline
+68,Layout,columns,layout split dual sidebar,Column layout split,Outline
+69,Layout,arrows-out,fullscreen expand enlarge zoom,Fullscreen maximize,Outline
+70,Layout,arrows-in,reduce shrink collapse exit,Minimize reduce,Outline
+71,Layout,sidebar,panel drawer navigation menu,Sidebar panel,Outline
+72,Social,heart,like love favorite wishlist,Like favorite love,Outline
+73,Social,star,rating review favorite bookmark,Star rating favorite,Outline
+74,Social,thumbs-up,like approve agree positive,Like approve thumb,Outline
+75,Social,thumbs-down,dislike disapprove disagree negative,Dislike disapprove,Outline
+76,Social,bookmark,save later favorite mark,Bookmark save,Outline
+77,Social,flag,report mark important highlight,Flag report,Outline
+78,Device,device-mobile,mobile phone device touch,Mobile smartphone,Outline
+79,Device,device-tablet,ipad device touch screen,Tablet device,Outline
+80,Device,monitor,desktop screen computer display,Desktop monitor,Outline
+81,Device,laptop,notebook computer portable device,Laptop computer,Outline
+82,Device,printer,print document output paper,Printer print,Outline
+83,Security,lock,secure password protected private,Lock secure,Outline
+84,Security,lock-open,open access unsecure public,Unlock open,Outline
+85,Security,shield,protection security safe guard,Shield protection,Outline
+86,Security,key,password access unlock login,Key password,Outline
+87,Security,eye,view show visible password,Show password view,Outline
+88,Security,eye-slash,hide invisible password hidden,Hide password,Outline
+89,Location,map-pin,location marker place address,Location pin marker,Outline
+90,Location,map,directions navigate geography location,Map directions,Outline
+91,Location,compass,compass direction pointer arrow,Navigation compass,Outline
+92,Location,globe,world international global web,Globe world,Outline
+93,Time,calendar,date schedule event appointment,Calendar date,Outline
+94,Time,arrows-clockwise,reload sync update refresh,Refresh reload,Outline
+95,Time,arrow-counter-clockwise,undo back revert history,Undo revert,Outline
+96,Time,arrow-clockwise,redo forward repeat history,Redo forward,Outline
+97,Development,code,develop programming syntax html,Code development,Outline
+98,Development,terminal,console cli command shell,Terminal console,Outline
+99,Development,git-branch,version control branch merge,Git branch,Outline
+100,Development,github-logo,repository code open source,GitHub repository,Outline
+101,Style Config,bold-typography-icon-system,"bold typography, editorial, mono label, phosphor, weight regular, minimal, icon+label required, size 20–32","Bold Typography Mobile style: weight=""regular"". Size 20px for UI controls, 32px for feature anchors. Icons MUST be paired with a Mono-stack text label (JetBrains Mono). Standalone icons only allowed for standard navigation (e.g., Back arrow). Accent color #FF3D00 only.",Outline
+102,Style Config,cyberpunk-icon-system,"cyberpunk, neon, glow, hud, phosphor, weight regular, accent glow, dark, angular, react native","Cyberpunk Mobile HUD style: weight=""regular"", color={colors.accent} (#00FF88 Matrix Green). Wrap every icon in a View with shadowColor: colors.accent / shadowOpacity: 0.6 / shadowRadius: 8 to simulate neon glow. Use borderRadius: 0 on wrapper. Avoid rounded icon containers. Always pair icon with data label in JetBrains Mono.",Outline
+103,Style Config,academia-icon-system,"academia, library, brass, ornate, phosphor, weight thin, muted warm, scholarly, mobile","Academia (Scholarly Mobile) style: weight=""thin"" (thin engraved feel), color={colors.brass} (#C9A962). No sharp geometric or tech-inspired icons. Prefer book, scroll, key, quill-type icon metaphors. Wrap in circular View with 1px brass border. Avoid neon or saturated colored icons. All icon-only navigation must have an accessibilityLabel.",Outline
+104,Style Config,web3-bitcoin-icon-system,"web3, bitcoin, defi, crypto, neon orange, holographic, blurview, phosphor, glow, fintech mobile","Bitcoin DeFi Mobile style: weight=""regular"", color={colors.bitcoinOrange} (#F7931A). Wrap icons in circular BlurView (intensity: 20) with 1px borderColor: '#F7931A' border (Holographic Node effect). shadowColor: '#F7931A' / shadowOpacity: 0.4 / shadowRadius: 8. Prefer finance/data icons (TrendUp, Wallet, Shield, Layers). All data icons use JetBrains Mono label.",Outline
+105,Guideline,icon-fallback-rules,"icon fallback, phosphor, heroicons, any icon, extended set",Icon library strategy and fallback rules,Outline

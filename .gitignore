@@ -1,0 +1,10 @@
+.venv/
+iconwall-*/
+iconwall-generate.py
+docs/
+__pycache__/
+*.pyc
+.DS_Store
+references/.agents/
+references/.claude/
+references/skills-lock.json

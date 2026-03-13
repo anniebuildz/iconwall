@@ -1,0 +1,162 @@
+No,Product Type,Primary,Secondary,Accent,Notes
+1,SaaS (General),#2563EB,#3B82F6,#EA580C,Trust blue + orange CTA contrast [Accent adjusted from #F97316 for WCAG 3:1]
+2,Micro SaaS,#6366F1,#818CF8,#059669,Indigo primary + emerald CTA [Accent adjusted from #10B981 for WCAG 3:1]
+3,E-commerce,#059669,#10B981,#EA580C,Success green + urgency orange [Accent adjusted from #F97316 for WCAG 3:1]
+4,E-commerce Luxury,#1C1917,#44403C,#A16207,Premium dark + gold accent [Accent adjusted from #CA8A04 for WCAG 3:1]
+5,B2B Service,#0F172A,#334155,#0369A1,Professional navy + blue CTA
+6,Financial Dashboard,#0F172A,#1E293B,#22C55E,Dark bg + green positive indicators
+7,Analytics Dashboard,#1E40AF,#3B82F6,#D97706,Blue data + amber highlights [Accent adjusted from #F59E0B for WCAG 3:1]
+8,Healthcare App,#0891B2,#22D3EE,#059669,Calm cyan + health green
+9,Educational App,#4F46E5,#818CF8,#EA580C,Playful indigo + energetic orange [Accent adjusted from #F97316 for WCAG 3:1]
+10,Creative Agency,#EC4899,#F472B6,#0891B2,Bold pink + cyan accent [Accent adjusted from #06B6D4 for WCAG 3:1]
+11,Portfolio/Personal,#18181B,#3F3F46,#2563EB,Monochrome + blue accent
+12,Gaming,#7C3AED,#A78BFA,#F43F5E,Neon purple + rose action
+13,Government/Public Service,#0F172A,#334155,#0369A1,High contrast navy + blue
+14,Fintech/Crypto,#F59E0B,#FBBF24,#8B5CF6,Gold trust + purple tech
+15,Social Media App,#E11D48,#FB7185,#2563EB,Vibrant rose + engagement blue
+16,Productivity Tool,#0D9488,#14B8A6,#EA580C,Teal focus + action orange [Accent adjusted from #F97316 for WCAG 3:1]
+17,Design System/Component Library,#4F46E5,#6366F1,#EA580C,Indigo brand + doc hierarchy [Accent adjusted from #F97316 for WCAG 3:1]
+18,AI/Chatbot Platform,#7C3AED,#A78BFA,#0891B2,AI purple + cyan interactions [Accent adjusted from #06B6D4 for WCAG 3:1]
+19,NFT/Web3 Platform,#8B5CF6,#A78BFA,#FBBF24,Purple tech + gold value
+20,Creator Economy Platform,#EC4899,#F472B6,#EA580C,Creator pink + engagement orange [Accent adjusted from #F97316 for WCAG 3:1]
+21,Remote Work/Collaboration Tool,#6366F1,#818CF8,#059669,Calm indigo + success green [Accent adjusted from #10B981 for WCAG 3:1]
+22,Mental Health App,#8B5CF6,#C4B5FD,#059669,Calming lavender + wellness green [Accent adjusted from #10B981 for WCAG 3:1]
+23,Pet Tech App,#F97316,#FB923C,#2563EB,Playful orange + trust blue
+24,Smart Home/IoT Dashboard,#1E293B,#334155,#22C55E,Dark tech + status green
+25,EV/Charging Ecosystem,#0891B2,#22D3EE,#16A34A,Electric cyan + eco green [Accent adjusted from #22C55E for WCAG 3:1]
+26,Subscription Box Service,#D946EF,#E879F9,#EA580C,Excitement purple + urgency orange [Accent adjusted from #F97316 for WCAG 3:1]
+27,Podcast Platform,#1E1B4B,#312E81,#F97316,Dark audio + warm accent
+28,Dating App,#E11D48,#FB7185,#EA580C,Romantic rose + warm orange [Accent adjusted from #F97316 for WCAG 3:1]
+29,Micro-Credentials/Badges Platform,#0369A1,#0EA5E9,#A16207,Trust blue + achievement gold [Accent adjusted from #CA8A04 for WCAG 3:1]
+30,Knowledge Base/Documentation,#475569,#64748B,#2563EB,Neutral grey + link blue
+31,Hyperlocal Services,#059669,#10B981,#EA580C,Location green + action orange [Accent adjusted from #F97316 for WCAG 3:1]
+32,Beauty/Spa/Wellness Service,#EC4899,#F9A8D4,#8B5CF6,Soft pink + lavender luxury
+33,Luxury/Premium Brand,#1C1917,#44403C,#A16207,Premium black + gold accent [Accent adjusted from #CA8A04 for WCAG 3:1]
+34,Restaurant/Food Service,#DC2626,#F87171,#A16207,Appetizing red + warm gold [Accent adjusted from #CA8A04 for WCAG 3:1]
+35,Fitness/Gym App,#F97316,#FB923C,#22C55E,Energy orange + success green
+36,Real Estate/Property,#0F766E,#14B8A6,#0369A1,Trust teal + professional blue
+37,Travel/Tourism Agency,#0EA5E9,#38BDF8,#EA580C,Sky blue + adventure orange [Accent adjusted from #F97316 for WCAG 3:1]
+38,Hotel/Hospitality,#1E3A8A,#3B82F6,#A16207,Luxury navy + gold service [Accent adjusted from #CA8A04 for WCAG 3:1]
+39,Wedding/Event Planning,#DB2777,#F472B6,#A16207,Romantic pink + elegant gold [Accent adjusted from #CA8A04 for WCAG 3:1]
+40,Legal Services,#1E3A8A,#1E40AF,#B45309,Authority navy + trust gold
+41,Insurance Platform,#0369A1,#0EA5E9,#16A34A,Security blue + protected green [Accent adjusted from #22C55E for WCAG 3:1]
+42,Banking/Traditional Finance,#0F172A,#1E3A8A,#A16207,Trust navy + premium gold [Accent adjusted from #CA8A04 for WCAG 3:1]
+43,Online Course/E-learning,#0D9488,#2DD4BF,#EA580C,Progress teal + achievement orange [Accent adjusted from #F97316 for WCAG 3:1]
+44,Non-profit/Charity,#0891B2,#22D3EE,#EA580C,Compassion blue + action orange [Accent adjusted from #F97316 for WCAG 3:1]
+45,Music Streaming,#1E1B4B,#4338CA,#22C55E,Dark audio + play green
+46,Video Streaming/OTT,#0F0F23,#1E1B4B,#E11D48,Cinema dark + play red
+47,Job Board/Recruitment,#0369A1,#0EA5E9,#16A34A,Professional blue + success green [Accent adjusted from #22C55E for WCAG 3:1]
+48,Marketplace (P2P),#7C3AED,#A78BFA,#16A34A,Trust purple + transaction green [Accent adjusted from #22C55E for WCAG 3:1]
+49,Logistics/Delivery,#2563EB,#3B82F6,#EA580C,Tracking blue + delivery orange [Accent adjusted from #F97316 for WCAG 3:1]
+50,Agriculture/Farm Tech,#15803D,#22C55E,#A16207,Earth green + harvest gold [Accent adjusted from #CA8A04 for WCAG 3:1]
+51,Construction/Architecture,#64748B,#94A3B8,#EA580C,Industrial grey + safety orange [Accent adjusted from #F97316 for WCAG 3:1]
+52,Automotive/Car Dealership,#1E293B,#334155,#DC2626,Premium dark + action red
+53,Photography Studio,#18181B,#27272A,#F8FAFC,Pure black + white contrast
+54,Coworking Space,#F59E0B,#FBBF24,#2563EB,Energetic amber + booking blue
+55,Home Services (Plumber/Electrician),#1E40AF,#3B82F6,#EA580C,Professional blue + urgent orange [Accent adjusted from #F97316 for WCAG 3:1]
+56,Childcare/Daycare,#F472B6,#FBCFE8,#16A34A,Soft pink + safe green [Accent adjusted from #22C55E for WCAG 3:1]
+57,Senior Care/Elderly,#0369A1,#38BDF8,#16A34A,Calm blue + reassuring green [Accent adjusted from #22C55E for WCAG 3:1]
+58,Medical Clinic,#0891B2,#22D3EE,#16A34A,Medical teal + health green [Accent adjusted from #22C55E for WCAG 3:1]
+59,Pharmacy/Drug Store,#15803D,#22C55E,#0369A1,Pharmacy green + trust blue
+60,Dental Practice,#0EA5E9,#38BDF8,#0EA5E9,Fresh blue + smile yellow [Accent adjusted from #FBBF24 for WCAG 3:1]
+61,Veterinary Clinic,#0D9488,#14B8A6,#EA580C,Caring teal + warm orange [Accent adjusted from #F97316 for WCAG 3:1]
+62,Florist/Plant Shop,#15803D,#22C55E,#EC4899,Natural green + floral pink
+63,Bakery/Cafe,#92400E,#B45309,#92400E,Warm brown + cream white [Accent adjusted from #F8FAFC for WCAG 3:1]
+64,Brewery/Winery,#7C2D12,#B91C1C,#A16207,Deep burgundy + craft gold [Accent adjusted from #CA8A04 for WCAG 3:1]
+65,Airline,#1E3A8A,#3B82F6,#EA580C,Sky blue + booking orange [Accent adjusted from #F97316 for WCAG 3:1]
+66,News/Media Platform,#DC2626,#EF4444,#1E40AF,Breaking red + link blue
+67,Magazine/Blog,#18181B,#3F3F46,#EC4899,Editorial black + accent pink
+68,Freelancer Platform,#6366F1,#818CF8,#16A34A,Creative indigo + hire green [Accent adjusted from #22C55E for WCAG 3:1]
+69,Marketing Agency,#EC4899,#F472B6,#0891B2,Bold pink + creative cyan [Accent adjusted from #06B6D4 for WCAG 3:1]
+70,Event Management,#7C3AED,#A78BFA,#EA580C,Excitement purple + action orange [Accent adjusted from #F97316 for WCAG 3:1]
+71,Membership/Community,#7C3AED,#A78BFA,#16A34A,Community purple + join green [Accent adjusted from #22C55E for WCAG 3:1]
+72,Newsletter Platform,#0369A1,#0EA5E9,#EA580C,Trust blue + subscribe orange [Accent adjusted from #F97316 for WCAG 3:1]
+73,Digital Products/Downloads,#6366F1,#818CF8,#16A34A,Digital indigo + buy green [Accent adjusted from #22C55E for WCAG 3:1]
+74,Church/Religious Organization,#7C3AED,#A78BFA,#A16207,Spiritual purple + warm gold [Accent adjusted from #CA8A04 for WCAG 3:1]
+75,Sports Team/Club,#DC2626,#EF4444,#DC2626,Team red + championship gold [Accent adjusted from #FBBF24 for WCAG 3:1]
+76,Museum/Gallery,#18181B,#27272A,#18181B,Gallery black + white space [Accent adjusted from #F8FAFC for WCAG 3:1]
+77,Theater/Cinema,#1E1B4B,#312E81,#CA8A04,Dramatic dark + spotlight gold
+78,Language Learning App,#4F46E5,#818CF8,#16A34A,Learning indigo + progress green [Accent adjusted from #22C55E for WCAG 3:1]
+79,Coding Bootcamp,#0F172A,#1E293B,#22C55E,Terminal dark + success green
+80,Cybersecurity Platform,#00FF41,#0D0D0D,#FF3333,Matrix green + alert red
+81,Developer Tool / IDE,#1E293B,#334155,#22C55E,Code dark + run green
+82,Biotech / Life Sciences,#0EA5E9,#0284C7,#059669,DNA blue + life green [Accent adjusted from #10B981 for WCAG 3:1]
+83,Space Tech / Aerospace,#F8FAFC,#94A3B8,#3B82F6,Star white + launch blue
+84,Architecture / Interior,#171717,#404040,#A16207,Minimal black + accent gold [Accent adjusted from #D4AF37 for WCAG 3:1]
+85,Quantum Computing Interface,#00FFFF,#7B61FF,#FF00FF,Quantum cyan + interference purple
+86,Biohacking / Longevity App,#FF4D4D,#4D94FF,#059669,Bio red/blue + vitality green [Accent adjusted from #00E676 for WCAG 3:1]
+87,Autonomous Drone Fleet Manager,#00FF41,#008F11,#FF3333,Terminal green + alert red
+88,Generative Art Platform,#18181B,#3F3F46,#EC4899,Canvas neutral + creative pink
+89,Spatial Computing OS / App,#FFFFFF,#E5E5E5,#FFFFFF,Glass white + system blue [Accent adjusted from #007AFF for WCAG 3:1]
+90,Sustainable Energy / Climate Tech,#059669,#10B981,#059669,Nature green + solar gold [Accent adjusted from #FBBF24 for WCAG 3:1]
+91,Personal Finance Tracker,#1E40AF,#3B82F6,#059669,Trust blue + profit green on dark
+92,Chat & Messaging App,#2563EB,#6366F1,#059669,Messenger blue + online green
+93,Notes & Writing App,#78716C,#A8A29E,#D97706,Warm ink + amber accent on cream
+94,Habit Tracker,#D97706,#F59E0B,#059669,Streak amber + habit green
+95,Food Delivery / On-Demand,#EA580C,#F97316,#2563EB,Appetizing orange + trust blue
+96,Ride Hailing / Transportation,#1E293B,#334155,#2563EB,Map dark + route blue
+97,Recipe & Cooking App,#9A3412,#C2410C,#059669,Warm terracotta + fresh green
+98,Meditation & Mindfulness,#7C3AED,#8B5CF6,#059669,Calm lavender + mindful green
+99,Weather App,#0284C7,#0EA5E9,#F59E0B,Sky blue + sun amber
+100,Diary & Journal App,#92400E,#A16207,#6366F1,Warm journal brown + ink violet
+101,CRM & Client Management,#2563EB,#3B82F6,#059669,Professional blue + deal green
+102,Inventory & Stock Management,#334155,#475569,#059669,Industrial slate + stock green
+103,Flashcard & Study Tool,#7C3AED,#8B5CF6,#059669,Study purple + correct green
+104,Booking & Appointment App,#0284C7,#0EA5E9,#059669,Calendar blue + available green
+105,Invoice & Billing Tool,#1E3A5F,#2563EB,#059669,Navy professional + paid green
+106,Grocery & Shopping List,#059669,#10B981,#D97706,Fresh green + food amber
+107,Timer & Pomodoro,#DC2626,#EF4444,#059669,Focus red on dark + break green
+108,Parenting & Baby Tracker,#EC4899,#F472B6,#0284C7,Soft pink + trust blue
+109,Scanner & Document Manager,#1E293B,#334155,#2563EB,Document grey + scan blue
+110,Calendar & Scheduling App,#2563EB,#3B82F6,#059669,Calendar blue + event green
+111,Password Manager,#1E3A5F,#334155,#059669,Vault dark blue + secure green
+112,Expense Splitter / Bill Split,#059669,#10B981,#DC2626,Balance green + owe red
+113,Voice Recorder & Memo,#DC2626,#EF4444,#2563EB,Recording red + waveform blue
+114,Bookmark & Read-Later,#D97706,#F59E0B,#2563EB,Warm amber + link blue
+115,Translator App,#2563EB,#0891B2,#EA580C,Global blue + teal + accent orange
+116,Calculator & Unit Converter,#EA580C,#F97316,#2563EB,Operation orange on dark
+117,Alarm & World Clock,#D97706,#F59E0B,#6366F1,Time amber + night indigo on dark
+118,File Manager & Transfer,#2563EB,#3B82F6,#D97706,Folder blue + file amber
+119,Email Client,#2563EB,#3B82F6,#DC2626,Inbox blue + priority red
+120,Casual Puzzle Game,#EC4899,#8B5CF6,#F59E0B,Cheerful pink + reward gold
+121,Trivia & Quiz Game,#2563EB,#7C3AED,#F59E0B,Quiz blue + gold leaderboard
+122,Card & Board Game,#15803D,#166534,#D97706,Felt green + gold on dark
+123,Idle & Clicker Game,#D97706,#F59E0B,#7C3AED,Coin gold + prestige purple
+124,Word & Crossword Game,#15803D,#059669,#D97706,Word green + letter amber
+125,Arcade & Retro Game,#DC2626,#2563EB,#22C55E,Neon red+blue on dark + score green
+126,Photo Editor & Filters,#7C3AED,#6366F1,#0891B2,Editor violet + filter cyan on dark
+127,Short Video Editor,#EC4899,#DB2777,#2563EB,Video pink on dark + timeline blue
+128,Drawing & Sketching Canvas,#7C3AED,#8B5CF6,#0891B2,Canvas purple + tool teal on dark
+129,Music Creation & Beat Maker,#7C3AED,#6366F1,#22C55E,Studio purple + waveform green on dark
+130,Meme & Sticker Maker,#EC4899,#F59E0B,#2563EB,Viral pink + comedy yellow + share blue
+131,AI Photo & Avatar Generator,#7C3AED,#6366F1,#EC4899,AI purple + generation pink
+132,Link-in-Bio Page Builder,#2563EB,#7C3AED,#EC4899,Brand blue + creator purple
+133,Wardrobe & Outfit Planner,#BE185D,#EC4899,#D97706,Fashion rose + gold accent
+134,Plant Care Tracker,#15803D,#059669,#D97706,Nature green + sun yellow
+135,Book & Reading Tracker,#78716C,#92400E,#D97706,Book brown + page amber
+136,Couple & Relationship App,#BE185D,#EC4899,#DC2626,Romance rose + love red
+137,Family Calendar & Chores,#2563EB,#059669,#D97706,Family blue + chore green
+138,Mood Tracker,#7C3AED,#6366F1,#D97706,Mood purple + insight amber
+139,Gift & Wishlist,#DC2626,#D97706,#EC4899,Gift red + gold + surprise pink
+140,Running & Cycling GPS,#EA580C,#F97316,#059669,Energetic orange + pace green on dark
+141,Yoga & Stretching Guide,#6B7280,#78716C,#0891B2,Sage neutral + calm teal
+142,Sleep Tracker,#4338CA,#6366F1,#7C3AED,Night indigo + dream violet on dark
+143,Calorie & Nutrition Counter,#059669,#10B981,#EA580C,Healthy green + macro orange
+144,Period & Cycle Tracker,#BE185D,#EC4899,#7C3AED,Blush rose + fertility lavender
+145,Medication & Pill Reminder,#0284C7,#0891B2,#DC2626,Medical blue + alert red
+146,Water & Hydration Reminder,#0284C7,#06B6D4,#0891B2,Refreshing blue + water cyan
+147,Fasting & Intermittent Timer,#6366F1,#4338CA,#059669,Fasting indigo on dark + eating green
+148,Anonymous Community / Confession,#475569,#334155,#0891B2,Protective grey + subtle teal on dark
+149,Local Events & Discovery,#EA580C,#F97316,#2563EB,Event orange + map blue
+150,Study Together / Virtual Coworking,#2563EB,#3B82F6,#059669,Focus blue + session green
+151,Coding Challenge & Practice,#22C55E,#059669,#D97706,Code green + difficulty amber on dark
+152,Kids Learning (ABC & Math),#2563EB,#F59E0B,#EC4899,Learning blue + play yellow + fun pink
+153,Music Instrument Learning,#DC2626,#9A3412,#D97706,Musical red + warm amber
+154,Parking Finder,#2563EB,#059669,#DC2626,Available blue/green + occupied red
+155,Public Transit Guide,#2563EB,#0891B2,#EA580C,Transit blue + line colors
+156,Road Trip Planner,#EA580C,#0891B2,#D97706,Adventure orange + map teal
+157,VPN & Privacy Tool,#1E3A5F,#334155,#22C55E,Shield dark + connected green
+158,Emergency SOS & Safety,#DC2626,#EF4444,#2563EB,Alert red + safety blue
+159,Wallpaper & Theme App,#7C3AED,#EC4899,#2563EB,Aesthetic purple + trending pink
+160,White Noise & Ambient Sound,#475569,#334155,#4338CA,Ambient grey + deep indigo on dark
+161,Home Decoration & Interior Design,#78716C,#A8A29E,#D97706,Interior warm grey + gold accent
